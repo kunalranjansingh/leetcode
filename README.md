@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1663-smallest-string-with-a-given-numeric-value](https://github.com/kunalranjansingh/leetcode/tree/master/1663-smallest-string-with-a-given-numeric-value) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kunalranjansingh/leetcode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1903-largest-odd-number-in-string](https://github.com/kunalranjansingh/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/kunalranjansingh/leetcode/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Backtracking
 |  |
 | ------- |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/kunalranjansingh/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [2762-continuous-subarrays](https://github.com/kunalranjansingh/leetcode/tree/master/2762-continuous-subarrays) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/kunalranjansingh/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/kunalranjansingh/leetcode/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -771,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/kunalranjansingh/leetcode/tree/master/0845-longest-mountain-in-array) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/kunalranjansingh/leetcode/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Timsort
 |  |
 | ------- |
