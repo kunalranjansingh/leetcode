@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1663-smallest-string-with-a-given-numeric-value](https://github.com/kunalranjansingh/leetcode/tree/master/1663-smallest-string-with-a-given-numeric-value) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kunalranjansingh/leetcode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1903-largest-odd-number-in-string](https://github.com/kunalranjansingh/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/kunalranjansingh/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/kunalranjansingh/leetcode/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Backtracking
 |  |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1652-defuse-the-bomb](https://github.com/kunalranjansingh/leetcode/tree/master/1652-defuse-the-bomb) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kunalranjansingh/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/kunalranjansingh/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/kunalranjansingh/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kunalranjansingh/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/kunalranjansingh/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [2762-continuous-subarrays](https://github.com/kunalranjansingh/leetcode/tree/master/2762-continuous-subarrays) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/kunalranjansingh/leetcode/tree/master/1323-maximum-69-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kunalranjansingh/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1903-largest-odd-number-in-string](https://github.com/kunalranjansingh/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/kunalranjansingh/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Pigeonhole Principle
 |  |
 | ------- |
