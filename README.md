@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/kunalranjansingh/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/kunalranjansingh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kunalranjansingh/leetcode/tree/master/0567-permutation-in-string) |
+| [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
 | [0846-hand-of-straights](https://github.com/kunalranjansingh/leetcode/tree/master/0846-hand-of-straights) |
 | [0890-find-and-replace-pattern](https://github.com/kunalranjansingh/leetcode/tree/master/0890-find-and-replace-pattern) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/kunalranjansingh/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0682-baseball-game](https://github.com/kunalranjansingh/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/kunalranjansingh/leetcode/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/kunalranjansingh/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/kunalranjansingh/leetcode/tree/master/0735-asteroid-collision) |
@@ -469,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/kunalranjansingh/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0622-design-circular-queue](https://github.com/kunalranjansingh/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/kunalranjansingh/leetcode/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/kunalranjansingh/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/kunalranjansingh/leetcode/tree/master/0933-number-of-recent-calls) |
@@ -591,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/kunalranjansingh/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0622-design-circular-queue](https://github.com/kunalranjansingh/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/kunalranjansingh/leetcode/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/kunalranjansingh/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kunalranjansingh/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -838,5 +842,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
