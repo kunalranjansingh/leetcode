@@ -15,7 +15,6 @@ public class Solution {
         ListNode slow = head;
         ListNode fast = head;
 
-        // Find meeting point
         while (fast != null && fast.next != null) {
 
             slow = slow.next;
