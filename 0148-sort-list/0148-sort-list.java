@@ -16,19 +16,6 @@ class Solution {
         }
 
         // Find middle
-        ListNode mid = middle(head);
-        ListNode right = mid.next;
-        mid.next = null;
-
-        // Sort both halves
-        ListNode left = sortList(head);
-        right = sortList(right);
-
-        // Merge both halves
-        return merge(left, right);
-    }
-
-    public ListNode middle(ListNode head) {
         ListNode slow = head;
         ListNode fast = head.next;
 
@@ -37,17 +24,21 @@ class Solution {
             fast = fast.next.next;
         }
 
-        return slow;
-    }
+        // Divide list
+        ListNode right = slow.next;
+        slow.next = null;
 
-    public ListNode merge(ListNode left, ListNode right) {
+        // Sort both parts
+        ListNode left = sortList(head);
+        right = sortList(right);
 
+        // Merge both parts
         ListNode dummy = new ListNode(0);
         ListNode curr = dummy;
 
         while (left != null && right != null) {
 
-            if (left.val <= right.val) {
+            if (left.val < right.val) {
                 curr.next = left;
                 left = left.next;
             } else {
