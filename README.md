@@ -486,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/kunalranjansingh/leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/kunalranjansingh/leetcode/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/kunalranjansingh/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/kunalranjansingh/leetcode/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/kunalranjansingh/leetcode/tree/master/0981-time-based-key-value-store) |
@@ -619,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/kunalranjansingh/leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/kunalranjansingh/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kunalranjansingh/leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/kunalranjansingh/leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/kunalranjansingh/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kunalranjansingh/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1670-design-front-middle-back-queue](https://github.com/kunalranjansingh/leetcode/tree/master/1670-design-front-middle-back-queue) |
