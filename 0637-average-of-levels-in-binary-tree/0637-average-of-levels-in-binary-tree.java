@@ -1,41 +1,34 @@
-
 class Solution {
     public List<Double> averageOfLevels(TreeNode root) {
 
-        List<Double> ans = new ArrayList<>();
+        List<Double> result = new ArrayList<>();
+        Queue<TreeNode> q = new LinkedList<>();
 
-        if(root == null) return ans;
+        q.add(root);
 
-        Queue<TreeNode> queue = new LinkedList<>();
-        queue.add(root);
+        while(!q.isEmpty()) {
 
-        while(!queue.isEmpty()) {
-
-            int size = queue.size();
-
-            double sum = 0;
-            int count = 0;
+            int size = q.size();
+            long sum = 0;
 
             for(int i = 0; i < size; i++) {
 
-                TreeNode node = queue.remove();
+                TreeNode curr = q.poll();
 
-                sum += node.val;
-                count++;
+                sum += curr.val;
 
-                if(node.left != null) {
-                    queue.add(node.left);
+                if(curr.left != null) {
+                    q.add(curr.left);
                 }
 
-                if(node.right != null) {
-                    queue.add(node.right);
+                if(curr.right != null) {
+                    q.add(curr.right);
                 }
             }
 
-            double avg = sum / count;
-            ans.add(avg);
+            result.add((double) sum / size);
         }
 
-        return ans;
+        return result;
     }
 }
