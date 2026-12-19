@@ -1,26 +1,28 @@
 class Solution {
-    int sum = 0;
-
     public int rangeSumBST(TreeNode root, int low, int high) {
-        inOrd(root, low, high);
+        int sum = 0;
+
+        if(root == null) return sum;
+
+        Queue<TreeNode> q = new LinkedList<>();
+        q.add(root);
+
+        while(!q.isEmpty()) {
+            TreeNode curr = q.poll();
+
+            if(curr.val >= low && curr.val <= high) {
+                sum += curr.val;
+            }
+
+            if(curr.left != null && curr.val > low) {
+                q.add(curr.left);
+            }
+
+            if(curr.right != null && curr.val < high) {
+                q.add(curr.right);
+            }
+        }
+
         return sum;
-    }
-
-    public void inOrd(TreeNode root, int low, int high) {
-        if(root == null) {
-            return;
-        }
-
-        if(root.val > low) {
-            inOrd(root.left, low, high);
-        }
-
-        if(root.val >= low && root.val <= high) {
-            sum += root.val;
-        }
-
-        if(root.val < high) {
-            inOrd(root.right, low, high);
-        }
     }
 }
