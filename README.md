@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/kunalranjansingh/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/kunalranjansingh/leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/kunalranjansingh/leetcode/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/kunalranjansingh/leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/kunalranjansingh/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/kunalranjansingh/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/kunalranjansingh/leetcode/tree/master/0057-insert-interval) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/kunalranjansingh/leetcode/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/kunalranjansingh/leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/kunalranjansingh/leetcode/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/kunalranjansingh/leetcode/tree/master/0085-maximal-rectangle) |
 | [0212-word-search-ii](https://github.com/kunalranjansingh/leetcode/tree/master/0212-word-search-ii) |
@@ -961,6 +963,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/kunalranjansingh/leetcode/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/kunalranjansingh/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kunalranjansingh/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/kunalranjansingh/leetcode/tree/master/0844-backspace-string-compare) |
